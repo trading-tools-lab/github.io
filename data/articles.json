@@ -1,5 +1,26 @@
 [
   {
+    "id": "checking-index-cfd-expiry-with-slickorps",
+    "title": "Checking Index CFD Expiry With Slickorps",
+    "category": "Article",
+    "summary": "How to match a cash CFD or a dated futures CFD to its price series and settlement rule By Zerik | December 21, 2026 A research sheet can carry an S&amp;P 500 chart and a calculated profit for a contract for difference, or…",
+    "readTime": "4 min",
+    "date": "2026-12-24",
+    "tags": [
+      "Article"
+    ],
+    "body": {
+      "intro": "<img src=\"assets/github-checking-index-cfd-expiry-with-slickorps-1.png\" alt=\"\" loading=\"lazy\"></p><p>How to match a cash CFD or a dated futures CFD to its price series and settlement rule</p><p>By Zerik | December 21, 2026</p><p>A research sheet can carry an S&amp;P 500 chart and a calculated profit for a contract for difference, or CFD, with the same index in its name. The calculation can still be wrong before any arithmetic begins. Slickorps includes an S&amp;P 500 reference in its public index catalogue and describes mobile access to live prices and positions. The useful starting point is the exact contract in the account. Its quote may track a cash-style series or a dated futures month, and those two references produce different records when the dated contract ends.",
+      "heading1": "Identify the price series",
+      "section1": "An undated cash index CFD has no scheduled expiry and typically aims to follow the cash index level. The provider can use a futures quote as an input and adjust it for the difference between futures and cash prices, including the effects of interest rates and expected dividends. An adjustment to the quote and a financing or dividend entry in the account are separate things. A dated futures CFD uses a specified futures contract as its reference and has its own expiry terms. The exchange futures contract provides a reference price, while the provider supplies the CFD quote and applies the contract’s settlement rules.</p><p>A repeatable series check uses the same timestamp, time zone and quote field on each side. The midpoint is the average of the two quoted prices and gives a reference for comparing levels. The actual closing or settlement price is needed for the profit-and-loss calculation. The dated row should include a contract month. A continuous futures chart joins successive months and may adjust past prices around each switch. A named month and its own settlement reference make it possible to reproduce the result later.",
+      "quote": "",
+      "heading2": "Read the expiry and roll rules",
+      "section2": "Pepperstone’s European site lists US500-F as a forward CFD priced from the front futures month. It describes an automatic switch before the exchange contract expires, a cash adjustment for the price difference between months and a spread cost at rollover. Slickorps publishes its index coverage and says overnight interest may apply depending on the product, direction and platform rules. In that app workflow the exact instrument and applicable terms determine which record to use. IG UK’s index CFD specifications give an explicit price mapping and a separate expiry reference for its dated US 500 product.</p><p>IG UK describes its US 500 cash CFD as undated. Its pricing notes explain that cash quotes take the difference between the cash index and the relevant futures month into account. The dated US 500 is specified for March, June, September and December. If the position goes to expiry, the S&amp;P 500 Special Opening Quotation, calculated from the opening auctions of the constituent stocks, is the settlement reference. Half the applicable IG spread is added or subtracted at expiry. A daily chart close can be hours away from the observation used for that settlement. Where an IG position is rolled, the old one closes and a new one opens.</p><p><strong>Reconcile two prices at a roll</strong></p><p>Suppose comparable marks for the old and new months are 6,032 and 6,077 at the same instant. For a hypothetical long CFD worth $2 per point, switching the price reference raises its marked value by $90. Under the cash-adjustment method above, a $90 debit offsets that change. An assumed two-point rollover spread costs $4. In a separate expiry example, a contract with a 6,000 entry and a final booked settlement price of 6,032 realizes a $64 gain before other costs. Those two examples leave different account entries for a researcher to reconcile.</p><p>A usable comparison sheet keeps the contract label, month or undated status, quote source, cash value per point and any financing on one line. For a dated contract it also records the official settlement reference and roll rule, with spaces for any closing and opening prices or cash adjustments. With those fields present, another reader can reproduce the calculation and identify which part came from a market move, the difference between months or the provider’s pricing.",
+      "close": ""
+    },
+    "status": "published"
+  },
+  {
     "id": "ninjatrader-review-powerful-futures-tools-but-not-a-beginner-friendly-shortcut",
     "title": "NinjaTrader Review: Powerful Futures Tools, but Not a Beginner-Friendly Shortcut",
     "category": "Article",
